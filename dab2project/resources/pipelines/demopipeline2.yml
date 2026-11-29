@@ -1,0 +1,14 @@
+resources:
+  pipelines:
+    pipeline_demopipeline2:
+      name: demopipeline2
+      libraries:
+        - glob:
+            include: ../../src/pipelines/demopipeline2/transformations/**
+      schema: motorola
+      continuous: false
+      photon: true
+      channel: CURRENT
+      catalog: ${var.catalog_name}
+      serverless: true
+      root_path: ../../src/pipelines/demopipeline2
