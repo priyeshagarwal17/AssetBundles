@@ -1,0 +1,15 @@
+# This is a yaml file for jobs in bundle
+resources:
+  jobs:
+    Ingestion_job:
+      name: Ingestion_job
+      tasks:
+        - task_key: Ingestion
+          notebook_task:
+            notebook_path: ../../src/Notebooks/Inegstion.ipynb
+            base_parameters:
+              catalog_name: ${var.catalog_name}
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
